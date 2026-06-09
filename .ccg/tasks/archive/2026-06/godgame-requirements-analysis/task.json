@@ -1,0 +1,12 @@
+{
+  "id": "godgame-requirements-analysis",
+  "title": "深度分析 GodGame 设计需求体系",
+  "status": "completed",
+  "complexity": "L+",
+  "risk": "medium",
+  "domain": "architecture",
+  "currentPhase": "completed",
+  "nextAction": "归档任务",
+  "createdAt": "2026-06-09T05:52:42.4352382Z",
+  "branch": "none"
+}
